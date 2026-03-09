@@ -8,3 +8,5 @@ logs/
 generated/
 .claude/
 _tasks/
+claude.md
+CLAUDE.md
