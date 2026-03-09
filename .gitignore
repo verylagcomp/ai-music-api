@@ -1,0 +1,10 @@
+appsettings.Development.json
+.env
+bin/
+obj/
+*.user
+.vs/
+logs/
+generated/
+.claude/
+_tasks/

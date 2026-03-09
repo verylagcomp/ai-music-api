@@ -1,0 +1,6 @@
+@MusicGenBot.Api_HostAddress = http://localhost:5206
+
+GET {{MusicGenBot.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

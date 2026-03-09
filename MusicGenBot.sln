@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{EA0ACF8A-31F9-4C70-ADC4-85DABC96C952}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusicGenBot.Api", "src\MusicGenBot.Api\MusicGenBot.Api.csproj", "{CE5DC60E-2513-4564-BB50-9742B8412AEE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusicGenBot.Core", "src\MusicGenBot.Core\MusicGenBot.Core.csproj", "{91124B0C-A2A0-479F-AB3B-94A5128FCFC0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusicGenBot.DAL", "src\MusicGenBot.DAL\MusicGenBot.DAL.csproj", "{C57CA3ED-5F01-4187-A261-DBE56C0775E5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusicGenBot.Integrations.ElevenLabs", "src\MusicGenBot.Integrations.ElevenLabs\MusicGenBot.Integrations.ElevenLabs.csproj", "{7096D5D7-90F9-4C19-91F6-C606E9CAFFC2}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{7DC2B5CF-D575-483E-A368-9E1979C1C578}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MusicGenBot.Tests", "tests\MusicGenBot.Tests\MusicGenBot.Tests.csproj", "{FB2F728C-AB9E-4DA5-970F-1589522EDB28}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CE5DC60E-2513-4564-BB50-9742B8412AEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CE5DC60E-2513-4564-BB50-9742B8412AEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CE5DC60E-2513-4564-BB50-9742B8412AEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CE5DC60E-2513-4564-BB50-9742B8412AEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{91124B0C-A2A0-479F-AB3B-94A5128FCFC0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{91124B0C-A2A0-479F-AB3B-94A5128FCFC0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{91124B0C-A2A0-479F-AB3B-94A5128FCFC0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{91124B0C-A2A0-479F-AB3B-94A5128FCFC0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C57CA3ED-5F01-4187-A261-DBE56C0775E5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C57CA3ED-5F01-4187-A261-DBE56C0775E5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C57CA3ED-5F01-4187-A261-DBE56C0775E5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C57CA3ED-5F01-4187-A261-DBE56C0775E5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7096D5D7-90F9-4C19-91F6-C606E9CAFFC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7096D5D7-90F9-4C19-91F6-C606E9CAFFC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7096D5D7-90F9-4C19-91F6-C606E9CAFFC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7096D5D7-90F9-4C19-91F6-C606E9CAFFC2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB2F728C-AB9E-4DA5-970F-1589522EDB28}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB2F728C-AB9E-4DA5-970F-1589522EDB28}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB2F728C-AB9E-4DA5-970F-1589522EDB28}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB2F728C-AB9E-4DA5-970F-1589522EDB28}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{CE5DC60E-2513-4564-BB50-9742B8412AEE} = {EA0ACF8A-31F9-4C70-ADC4-85DABC96C952}
+		{91124B0C-A2A0-479F-AB3B-94A5128FCFC0} = {EA0ACF8A-31F9-4C70-ADC4-85DABC96C952}
+		{C57CA3ED-5F01-4187-A261-DBE56C0775E5} = {EA0ACF8A-31F9-4C70-ADC4-85DABC96C952}
+		{7096D5D7-90F9-4C19-91F6-C606E9CAFFC2} = {EA0ACF8A-31F9-4C70-ADC4-85DABC96C952}
+		{FB2F728C-AB9E-4DA5-970F-1589522EDB28} = {7DC2B5CF-D575-483E-A368-9E1979C1C578}
+	EndGlobalSection
+EndGlobal
